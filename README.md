@@ -65,6 +65,18 @@ This section has moved here: [https://vitejs.dev/guide/build.html#advanced-base-
 
 This section has moved here: [https://vitejs.dev/guide/build.html](https://vitejs.dev/guide/build.html)
 
+#### GitHub Pages (auto deploy)
+
+1. Set the `homepage` field in `package.json` to your URL:
+   - `https://<YOUR_GITHUB_USER>.github.io/<YOUR_REPO_NAME>`
+2. Push to `main` or `master`, then GitHub Actions runs `.github/workflows/deploy.yml`.
+3. Check `Settings > Pages` for published site URL.
+
+#### Manual deploy (optional)
+
+- `npm run build`
+- `npm run preview`
+
 ### Troubleshooting
 
 This section has moved here: [https://vitejs.dev/guide/troubleshooting.html](https://vitejs.dev/guide/troubleshooting.html)
